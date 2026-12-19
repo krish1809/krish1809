@@ -190,12 +190,12 @@ Data Structures · Algorithms · Operating Systems · Database Systems · Comput
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1295](https://github.com/urunc-dev/urunc/pull/1295) in [urunc-dev/urunc](https://github.com/urunc-dev/urunc)
-2. 🎉 Merged PR [#29](https://github.com/krish1809/wearwise/pull/29) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
-3. 💪 Opened PR [#29](https://github.com/krish1809/wearwise/pull/29) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
-4. 🎉 Merged PR [#28](https://github.com/krish1809/wearwise/pull/28) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
-5. 💪 Opened PR [#28](https://github.com/krish1809/wearwise/pull/28) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
-6. 🎉 Merged PR [#27](https://github.com/krish1809/wearwise/pull/27) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
+1. 💪 Opened PR [#32](https://github.com/krish1809/wearwise/pull/32) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
+2. 🎉 Merged PR [#5](https://github.com/krish1809/devpilot/pull/5) in [krish1809/devpilot](https://github.com/krish1809/devpilot)
+3. 💪 Opened PR [#5](https://github.com/krish1809/devpilot/pull/5) in [krish1809/devpilot](https://github.com/krish1809/devpilot)
+4. 🎉 Merged PR [#4](https://github.com/krish1809/devpilot/pull/4) in [krish1809/devpilot](https://github.com/krish1809/devpilot)
+5. 💪 Opened PR [#4](https://github.com/krish1809/devpilot/pull/4) in [krish1809/devpilot](https://github.com/krish1809/devpilot)
+6. 🎉 Merged PR [#31](https://github.com/krish1809/wearwise/pull/31) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
 <!--END_SECTION:activity-->
 
 ---
