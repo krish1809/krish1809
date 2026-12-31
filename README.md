@@ -190,12 +190,12 @@ Data Structures · Algorithms · Operating Systems · Database Systems · Comput
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#71](https://github.com/krish1809/wearwise/pull/71) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
-2. 🎉 Merged PR [#70](https://github.com/krish1809/wearwise/pull/70) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
-3. 🎉 Merged PR [#69](https://github.com/krish1809/wearwise/pull/69) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
-4. 💪 Opened PR [#70](https://github.com/krish1809/wearwise/pull/70) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
-5. 💪 Opened PR [#69](https://github.com/krish1809/wearwise/pull/69) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
-6. 🎉 Merged PR [#68](https://github.com/krish1809/wearwise/pull/68) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
+1. 🎉 Merged PR [#74](https://github.com/krish1809/wearwise/pull/74) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
+2. 💪 Opened PR [#74](https://github.com/krish1809/wearwise/pull/74) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
+3. 🎉 Merged PR [#73](https://github.com/krish1809/wearwise/pull/73) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
+4. 💪 Opened PR [#73](https://github.com/krish1809/wearwise/pull/73) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
+5. 🎉 Merged PR [#72](https://github.com/krish1809/wearwise/pull/72) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
+6. 💪 Opened PR [#72](https://github.com/krish1809/wearwise/pull/72) in [krish1809/wearwise](https://github.com/krish1809/wearwise)
 <!--END_SECTION:activity-->
 
 ---
